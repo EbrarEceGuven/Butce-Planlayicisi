@@ -89,6 +89,28 @@ def tasarruf_hedefi():
             gereken_ay += 1
             print("Hedefinize yaklaşık", gereken_ay, "ayda ulaşabilirsiniz!")
 
+def tasarruf_ilerleme():
+
+    hedef = pozitif_tutar_al("Tasarruf hedefinizi giriniz: ")
+    birikim = pozitif_tutar_al("Şu ana kadar ne kadar biriktirdiniz?: ")
+
+    if birikim >= hedef:
+        print("Tebrikler! Tasarruf hedefinize ulaştınız!")
+
+    else:
+        yuzde = (birikim / hedef) * 100
+        kalan = hedef - birikim
+
+        print("\n--- Tasarruf İlerleme Durumu ---")
+        print("Tasarruf hedefi:", hedef, "TL")
+        print("Mevcut birikim:", birikim, "TL")
+        print("İlerleme:", yuzde, "%")
+        print("Kalan miktar:", kalan, "TL")
+
+
+
+
+
 def islem_ara():
     aranan = input("Aramak istediğiniz kelimeyi giriniz: ")
     bulundu = False
@@ -188,7 +210,8 @@ while True:
     print("7 - İşlem Sil")
     print("8 - Kategoriye Göre Ara")
     print("9 - Recursive Toplam Hesapla")
-    print("10 - Çıkış")
+    print("10 - Tasarruf İlerleme Durumu")
+    print("11 - Çıkış")
     print("========================================")
 
     secim = input("Seçiminiz: ")
@@ -220,7 +243,10 @@ while True:
     elif secim == "9":
         recursive_hesapla()
 
-    elif secim == "10":
+    elif: secim =="10":
+         tasarruf_ilerleme()
+
+    elif secim == "11":
         print("Program kapatılıyor. İyi günler!")
         break
 
