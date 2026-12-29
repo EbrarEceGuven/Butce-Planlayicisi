@@ -1,3 +1,5 @@
+from datetime import datetime
+
 gelirler=[]
 giderler=[]
 
@@ -23,7 +25,8 @@ def gelir_ekle():
     gelir = {
         "tutar": tutar,
         "kategori": kategori,
-        "aciklama": aciklama
+        "aciklama": aciklama,
+        "tarih": datetime.now().strftime("%d.%m.%Y")
     }
     gelirler.append(gelir)
     print("Gelir başarıyla eklendi!")
@@ -37,6 +40,7 @@ def gider_ekle():
         "tutar": tutar,
         "kategori": kategori,
         "aciklama": aciklama
+         "tarih": datetime.now().strftime("%d.%m.%Y")
     }
     giderler.append(gider)
     print("Gider başarıyla eklendi!")
@@ -48,6 +52,7 @@ def islemleri_listele():
         print("tutar:", gelir["tutar"],"TL")
         print("kategori:", gelir["kategori"])
         print("aciklama:", gelir["aciklama"])
+        print("tarih:", gelir["tarih"])
         print("---")
 
     print("\n-Giderler-")
@@ -56,6 +61,7 @@ def islemleri_listele():
         print("tutar:", gider["tutar"],"TL")
         print("kategori:", gider["kategori"])
         print("aciklama:", gider["aciklama"])
+        print("tarih:", gider["tarih"])
         print("---")
 
 def bakiye_goster():
@@ -203,7 +209,7 @@ while True:
     print("\n========== BÜTÇE PLANLAYICISI ==========")
     print("1 - Gelir Ekle")
     print("2 - Gider Ekle")
-    print("3 - İşlemleri Listele")
+    print("3 - İşlem Günlüğünü Görüntüle")
     print("4 - Bakiye Görüntüle")
     print("5 - Tasarruf Hedefi")
     print("6 - İşlem Ara")
