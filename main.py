@@ -39,7 +39,7 @@ def gider_ekle():
     gider = {
         "tutar": tutar,
         "kategori": kategori,
-        "aciklama": aciklama
+        "aciklama": aciklama,
          "tarih": datetime.now().strftime("%d.%m.%Y")
     }
     giderler.append(gider)
@@ -249,7 +249,7 @@ while True:
     elif secim == "9":
         recursive_hesapla()
 
-    elif: secim =="10":
+    elif secim == "10":
          tasarruf_ilerleme()
 
     elif secim == "11":
