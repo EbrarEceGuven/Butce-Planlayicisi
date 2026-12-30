@@ -26,5 +26,5 @@ Kullanıcıların gelir ve giderlerini takip etmelerine, mevcut bakiyelerini gö
 3. main.py dosyasını çalıştırın.
 
 ->Geliştiriciler
--Ebrar Ece GÜVEN
--Buse Nur KAPLAN
+ -Ebrar Ece GÜVEN
+ -Buse Nur KAPLAN
